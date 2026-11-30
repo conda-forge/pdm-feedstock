@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pdm
-  version: 2.29.7
+  version: "2.29.8"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pdm-${{ version }}.tar.gz
-  sha256: cc58224755ef310d2c7f0f0276782b0068da9a7d5bc70da995c1bf55c1a8296a
+  sha256: be2299898a4e3eeca88fcc7eb5dfa6e6bc882e619936cad8205710c23ac45305
 
 
 build:
