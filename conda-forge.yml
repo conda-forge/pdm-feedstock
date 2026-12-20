@@ -2,7 +2,7 @@ conda_install_tool: pixi
 conda_build_tool: rattler-build
 bot:
   automerge: true
-  inspection: update-grayskull
+  inspection: update
 build_platform:
   linux_ppc64le: linux_64
 conda_build:
