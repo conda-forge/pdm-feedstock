@@ -52,7 +52,12 @@ requirements:
     - httpx2 >=2.9.1,<3
 tests:
   - python:
-      python_version: ${{ python_min }}.*
+      python_version:
+        - ${{ python_min }}.*
+        # check any solveable python; usually latest...
+        - "*"
+        # ... or the latest closed python migration
+        # - ${{ python_check_max }}.*
       imports:
         - pdm
 
